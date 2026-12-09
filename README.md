@@ -1,42 +1,42 @@
 
-# ME Technologies Website
+# ME Technologies – Solar Energy Website
 
-## About the Project
-A responsive solar energy website developed for ME Technologies as part of the Code Saviours Web Development Internship.
-
-The website presents solar design services and energy solutions for homes, businesses, industries, and agriculture.
-
-## Website Pages
-- Home
-- About
-- Services
-- Projects
-- Contact
+## Project Overview
+ME Technologies is a responsive solar energy website designed to showcase solar energy solutions and services for residential, commercial, industrial, and agricultural customers.
 
 ## Features
-- Responsive website layout
-- Navigation between pages
-- Solar service and project cards
-- Project category filters
+- Responsive website design
+- Home page with company introduction
+- About Us page
+- Solar energy services
+- Projects gallery with category filters
 - Image lightbox
-- Contact form validation
-- Formspree contact form integration
-- Embedded map
+- Contact page with inquiry form
+- Mobile-friendly navigation
 
 ## Technologies Used
 - HTML5
 - CSS3
 - JavaScript
-- Formspree
+- Bootstrap
+- Font Awesome
+- Google Fonts
+
+## Website Pages
+1. Home
+2. About
+3. Services
+4. Projects
+5. Contact
 
 ## Live Website
-https://codesaviours-me-technologies.netlify.app/
+https://ayesha-bulids.github.io/codesaviours-me-technologies/
 
 ## GitHub Repository
 https://github.com/ayesha-bulids/codesaviours-me-technologies
 
-## Deployment
-Hosted on Netlify and connected to GitHub.
+## Developer
+Developed as part of the CodeSaviours Frontend Development Internship.
 
-## Internship
-Code Saviours Web Development Internship
+## Copyright
+© 2026 ME Technologies. All rights reserved.
