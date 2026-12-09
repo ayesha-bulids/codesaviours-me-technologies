@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,7 +7,6 @@
 
     <title>Solar Projects & Design Services | ME Technologies</title>
     <meta name="description" content="Explore solar energy project examples and solutions from ME Technologies for homes, businesses, industries, and agriculture.">
-    <meta name="description" content="Explore solar design services for residential, commercial, industrial and agricultural applications at ME Technologies.">
     <meta property="og:title" content="Solar Projects & Design Services | ME Technologies">
     <meta property="og:description" content="Explore solar design services for different solar energy applications.">
     <meta property="og:type" content="website">
@@ -205,7 +204,26 @@
 
 <body>
 
-    <!-- Keep your existing shared header/navbar here if your other pages use one. -->
+    <header class="main-header">
+        <div class="company-info">
+            <img src="images/Me%20technology%20logo.jpg"
+                 alt="ME Technologies Logo"
+                 class="company-logo">
+
+            <div>
+                <h1>ME Technologies</h1>
+                <p>Smart Solar Energy Solutions</p>
+            </div>
+        </div>
+
+        <nav aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="services.html">Services</a>
+            <a href="projects.html" aria-current="page">Projects</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
 
     <main class="projects-page">
 
@@ -228,7 +246,6 @@
 
         <section class="projects-grid" id="projectsGrid" aria-label="Solar design services">
 
-            <!-- Existing image 1: keep the verified image from your project folder -->
             <article class="project-card" data-category="residential">
                 <img src="images/solar-project-1.jpg"
                      alt="Solar installation image for residential solar services"
@@ -240,7 +257,6 @@
                 </div>
             </article>
 
-            <!-- Existing image 2: keep the verified image from your project folder -->
             <article class="project-card" data-category="commercial">
                 <img src="images/solar-project-2.jpg"
                      alt="Solar design image for commercial solar services"
@@ -313,6 +329,11 @@
         <img id="lightboxImage" src="" alt="">
     </div>
 
+    <footer>
+        <p>&copy; 2026 ME Technologies. All rights reserved.</p>
+        <a href="contact.html">Contact Us</a>
+    </footer>
+
     <script>
         const filterButtons = document.querySelectorAll(".project-filters button");
         const projectCards = document.querySelectorAll(".project-card");
@@ -337,9 +358,11 @@
         const lightbox = document.getElementById("imageLightbox");
         const lightboxImage = document.getElementById("lightboxImage");
         const closeButton = document.getElementById("lightboxClose");
+        let previousImage = null;
 
         document.querySelectorAll(".project-card img").forEach((img) => {
             img.addEventListener("click", () => {
+                previousImage = img;
                 lightboxImage.src = img.src;
                 lightboxImage.alt = img.alt;
                 lightbox.classList.add("open");
@@ -350,6 +373,10 @@
         function closeLightbox() {
             lightbox.classList.remove("open");
             lightboxImage.src = "";
+
+            if (previousImage) {
+                previousImage.focus();
+            }
         }
 
         closeButton.addEventListener("click", closeLightbox);
@@ -361,11 +388,10 @@
         });
 
         document.addEventListener("keydown", (event) => {
-            if (event.key === "Escape") {
+            if (event.key === "Escape" && lightbox.classList.contains("open")) {
                 closeLightbox();
             }
         });
     </script>
-
 </body>
 </html>
